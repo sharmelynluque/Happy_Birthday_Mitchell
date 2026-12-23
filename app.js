@@ -7,12 +7,12 @@ const wishes = [
     text: "Que nunca falten una buena conversación, una risa inesperada y pequeños momentos que hagan grande tu día."
   },
   {
-    symbol: "↗",
+    symbol: "↗️",
     title: "Proyectos que te ilusionen",
     text: "Que lleguen retos que te hagan crecer, ideas que te entusiasmen y oportunidades para mostrar todo lo capo que eres."
   },
   {
-    symbol: "☀",
+    symbol: "☀️",
     title: "Tiempo para ti",
     text: "Que entre tantos pendientes también haya descanso, aventuras y días que no necesiten ninguna reunión."
   },
@@ -33,13 +33,53 @@ const wishes = [
   }
 ];
 
+const mexicanPhrases = [
+  {
+    symbol: "🌮",
+    phrase: "¡Órale!",
+    meaning: "¡Excelente! ¡Bravo!"
+  },
+  {
+    symbol: "🎉",
+    phrase: "¡Va que va!",
+    meaning: "¡Eso es! ¡Vamos adelante!"
+  },
+  {
+    symbol: "😄",
+    phrase: "¡Chalala!",
+    meaning: "¡Qué emoción! ¡Qué fiesta!"
+  },
+  {
+    symbol: "🔥",
+    phrase: "¡Neta del Planeta!",
+    meaning: "¡De verdad! ¡Claro que sí!"
+  },
+  {
+    symbol: "✨",
+    phrase: "¡Que onda!",
+    meaning: "¿Qué hay? ¿Qué pasa? (amistoso)"
+  },
+  {
+    symbol: "🤞",
+    phrase: "Pongamos chonguitos",
+    meaning: "Que todo salga bien y la suerte te acompañe."
+  },
+  {
+    symbol: "🎊",
+    phrase: "¡Siempre recordaremos tus frases!",
+    meaning: "Tu ánimo y enseñanzas permanecerán siempre en nuestras memorias"
+  }
+];
+
 const welcome = document.getElementById("welcome");
 const celebration = document.getElementById("celebration");
 const openGift = document.getElementById("open-gift");
 const nextWish = document.getElementById("next-wish");
+const nextPhrase = document.getElementById("next-phrase");
 const replay = document.getElementById("replay");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 let wishIndex = 0;
+let phraseIndex = 0;
 
 function showWish(index) {
   const wish = wishes[index];
@@ -50,6 +90,17 @@ function showWish(index) {
   nextWish.textContent = index === wishes.length - 1
     ? "Volver al primer deseo ↺"
     : "Abrir otro deseo →";
+}
+
+function showPhrase(index) {
+  const phrase = mexicanPhrases[index];
+  document.getElementById("phrase-number").textContent = `${String(index + 1).padStart(2, "0")} / 06`;
+  document.getElementById("phrase-symbol").textContent = phrase.symbol;
+  document.getElementById("phrase-title").textContent = phrase.phrase;
+  document.getElementById("phrase-meaning").textContent = phrase.meaning;
+  nextPhrase.textContent = index === mexicanPhrases.length - 1
+    ? "Volver a la primera frase ↺"
+    : "Ver otra frase →";
 }
 
 function celebrate() {
@@ -91,13 +142,20 @@ nextWish.addEventListener("click", () => {
   showWish(wishIndex);
 });
 
+nextPhrase.addEventListener("click", () => {
+  phraseIndex = (phraseIndex + 1) % mexicanPhrases.length;
+  showPhrase(phraseIndex);
+});
+
 replay.addEventListener("click", () => {
   celebration.hidden = true;
   welcome.hidden = false;
   openGift.classList.remove("is-opening");
   openGift.disabled = false;
   wishIndex = 0;
+  phraseIndex = 0;
   showWish(wishIndex);
+  showPhrase(phraseIndex);
   document.getElementById("confetti").replaceChildren();
   window.scrollTo({ top: 0, behavior: "instant" });
   openGift.focus({ preventScroll: true });

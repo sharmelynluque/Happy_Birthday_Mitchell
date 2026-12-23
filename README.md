@@ -19,4 +19,6 @@ Abre http://localhost:8080. Detén el servidor con Ctrl+C.
 - `styles.css`: colores, caja y animaciones.
 
 ## Publicación 
- 
+ Feliz día Mitchell son los mejores deseos de:
+ - Shar 
+ - Vane

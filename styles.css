@@ -125,6 +125,13 @@ h2 { font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.2; }
 .wish-symbol { display: block; font-size: 2.3rem; color: var(--accent); margin: 10px 0 14px; }
 .wish-card h3 { font-size: 1.15rem; margin-bottom: 12px; font-weight: 600; }
 .wish-card p { color: var(--muted); font-size: .93rem; margin-bottom: 0; }
+.phrases-intro { color: var(--muted); font-size: .9rem; }
+.phrase-card { min-height: 280px; max-width: 510px; margin: 28px auto 22px; padding: 32px 28px; border: 1px solid #c7b6ff30; border-radius: 20px; background: #c7b6ff06; position: relative; }
+.phrase-number { position: absolute; top: 18px; right: 22px; color: var(--muted); font-size: .72rem; letter-spacing: .12em; }
+.phrase-symbol { display: block; font-size: 2.3rem; color: var(--lavender); margin: 10px 0 14px; }
+.phrase-card h3 { font-size: 1.15rem; margin-bottom: 12px; font-weight: 600; }
+.phrase-card p { color: var(--muted); font-size: .93rem; margin-bottom: 0; }
+.mexican-phrases { margin-top: 80px;}
 .primary-button { padding: 13px 22px; border-radius: 100px; color: #211829; background: var(--accent); border: none; font-weight: 600; font-size: .9rem; }
 .primary-button:hover { background: #ffdabf; }
 .primary-button span { margin-left: 10px; }
