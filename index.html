@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111329">
+    <meta name="description" content="Una cajita de buenos deseos para celebrar a Mitchell.">
+    <title>Un regalito para Mitchell</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="stars" aria-hidden="true"></div>
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+    <main>
+      <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+        <p class="eyebrow">HOY CELEBRAMOS A ALGUIEN ESPECIAL</p>
+        <h1 id="welcome-title">Mitchell, esto<br>es para <span>ti.</span></h1>
+        <p class="intro">Hay regalos que no caben en una caja.<br>Pero quisimos intentarlo.</p>
+
+        <button class="gift-button" id="open-gift" type="button" aria-label="Abrir el regalo de cumpleaños para Mitchell">
+          <span class="gift-glow" aria-hidden="true"></span>
+          <span class="gift" aria-hidden="true">
+            <span class="bow bow-left"></span>
+            <span class="bow bow-right"></span>
+            <span class="gift-lid"></span>
+            <span class="gift-body"></span>
+            <span class="gift-tag">M</span>
+          </span>
+          <span class="open-label">Toca para abrir tu regalo <span aria-hidden="true">↗</span></span>
+        </button>
+        <p class="little-note">Hecho con cariño. Y sin bugs intencionales.</p>
+      </section>
+
+      <section class="celebration" id="celebration" aria-labelledby="birthday-title" hidden>
+        <p class="eyebrow">UN NUEVO AÑO. MUCHAS COSAS BONITAS POR VENIR.</p>
+        <h1 id="birthday-title" tabindex="-1">¡Feliz cumpleaños,<br><span>Mitchell!</span></h1>
+        <img class="birthday-photo" src="./Mitchell.webp" alt="Mitchell sonriendo">
+        <p class="intro">Hoy el mejor release eres tú.</p>
+
+        <article class="letter" aria-labelledby="letter-title">
+          <div class="letter-heading">
+            <span class="letter-icon" aria-hidden="true">✦</span>
+            <p class="eyebrow">PARA UN DESARROLLADOR MUY CAPO</p>
+          </div>
+          <h2 id="letter-title">Qué suerte coincidir contigo. </h2>
+          <p>Tu responsabilidad se nota en lo que haces. Tu amabilidad, en cómo lo haces. Y tu paciencia, en cada vez que te tomas el tiempo de ayudar.</p>
+          <p>Más allá del código, hoy celebramos a la gran persona que eres. Que este nuevo año te regale motivos para sonreír, proyectos que te ilusionen y tiempo para disfrutar lo que más quieres.</p>
+          <p class="signature">Gracias por ser tú, Mitchell.<br><span>Este regalito va con mucho cariño.</span></p>
+        </article>
+
+        <section class="wishes" aria-labelledby="wishes-title">
+          <p class="eyebrow">TU CAJITA TODAVÍA TIENE MÁS</p>
+          <h2 id="wishes-title">Un deseo a la vez.</h2>
+          <p class="wishes-intro">Guardamos seis buenos deseos para tu nuevo año.</p>
+          <div class="wish-card" aria-live="polite" aria-atomic="true">
+            <span class="wish-number" id="wish-number">01 / 06</span>
+            <span class="wish-symbol" id="wish-symbol" aria-hidden="true">✦</span>
+            <h3 id="wish-title">Alegría en lo cotidiano</h3>
+            <p id="wish-text">Que nunca falten una buena conversación, una risa inesperada y pequeños momentos que hagan grande tu día.</p>
+          </div>
+          <button class="primary-button" id="next-wish" type="button">Abrir otro deseo <span aria-hidden="true">→</span></button>
+        </section>
+
+        <div class="closing">
+          <p>No necesitas compilar nada para merecer cosas bonitas.</p>
+          <span class="closing-heart" aria-hidden="true">♡</span>
+          <button class="text-button" id="replay" type="button">Volver a abrir la cajita</button>
+          <p class="little-note">Un pequeño regalo digital. Un gran «feliz cumpleaños».</p>
+        </div>
+      </section>
+    </main>
+    <noscript><p class="noscript">Activa JavaScript para abrir la cajita. ¡Feliz cumpleaños, Mitchell! Gracias por tu responsabilidad, amabilidad y paciencia.</p></noscript>
+  </body>
+</html>
