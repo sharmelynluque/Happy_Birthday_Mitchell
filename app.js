@@ -77,6 +77,7 @@ const openGift = document.getElementById("open-gift");
 const nextWish = document.getElementById("next-wish");
 const nextPhrase = document.getElementById("next-phrase");
 const replay = document.getElementById("replay");
+const backgroundMusic = document.getElementById("background-music");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 let wishIndex = 0;
 let phraseIndex = 0;
@@ -125,6 +126,9 @@ function celebrate() {
 
 openGift.addEventListener("click", () => {
   if (openGift.disabled) return;
+  backgroundMusic.play().catch((error) => {
+    console.error("No se pudo reproducir la música de fondo.", error);
+  });
   openGift.disabled = true;
   openGift.classList.add("is-opening");
 
